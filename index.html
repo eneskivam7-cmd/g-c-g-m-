@@ -21,44 +21,24 @@ cursor:pointer;
 
 /* gül */
 .rose{
-font-size:110px;
-opacity:0;
-transform:translateY(50px) scale(0.5);
-transition:1.5s;
+font-size:80px;
+animation:acil 2s infinite alternate;
 }
 
-/* sap */
-.stem{
-width:6px;
-height:120px;
-background:linear-gradient(#1faa1f,#0d4d0d);
-margin:auto;
-border-radius:10px;
-opacity:0;
-transition:1.5s;
+@keyframes acil{
+0%{transform:scale(0.7);}
+100%{transform:scale(1.1);}
 }
 
 /* yazı */
-.text{
-font-size:42px;
-margin-top:20px;
+.yazi{
+font-size:40px;
 opacity:0;
 transition:1s;
 }
 
-/* animasyon */
-.open .rose{
+.goster{
 opacity:1;
-transform:translateY(0) scale(1);
-}
-
-.open .stem{
-opacity:1;
-}
-
-.open .text{
-opacity:1;
-transition-delay:0.8s;
 }
 
 </style>
@@ -71,16 +51,16 @@ transition-delay:0.8s;
 
 <div class="rose">🌹</div>
 
-<div class="stem"></div>
-
-<div class="text">Gıcığım ❤️</div>
+<div id="yazi" class="yazi">
+Gıcığım ❤️
+</div>
 
 </div>
 
 <script>
 
 function ac(){
-document.body.classList.toggle("open");
+document.getElementById("yazi").classList.toggle("goster");
 }
 
 </script>

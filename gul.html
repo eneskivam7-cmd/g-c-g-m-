@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<title>Gıcığım 🌹</title>
+
+<style>
+
+body{
+margin:0;
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:black;
+font-family:Arial;
+color:white;
+text-align:center;
+cursor:pointer;
+}
+
+/* gül */
+.rose{
+font-size:110px;
+opacity:0;
+transform:translateY(50px) scale(0.5);
+transition:1.5s;
+}
+
+/* sap */
+.stem{
+width:6px;
+height:120px;
+background:linear-gradient(#1faa1f,#0d4d0d);
+margin:auto;
+border-radius:10px;
+opacity:0;
+transition:1.5s;
+}
+
+/* yazı */
+.text{
+font-size:42px;
+margin-top:20px;
+opacity:0;
+transition:1s;
+}
+
+/* animasyon */
+.open .rose{
+opacity:1;
+transform:translateY(0) scale(1);
+}
+
+.open .stem{
+opacity:1;
+}
+
+.open .text{
+opacity:1;
+transition-delay:0.8s;
+}
+
+</style>
+
+</head>
+
+<body onclick="ac()">
+
+<div>
+
+<div class="rose">🌹</div>
+
+<div class="stem"></div>
+
+<div class="text">Gıcığım ❤️</div>
+
+</div>
+
+<script>
+
+function ac(){
+document.body.classList.toggle("open");
+}
+
+</script>
+
+</body>
+</html>
